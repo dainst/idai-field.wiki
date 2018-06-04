@@ -9,3 +9,7 @@
 ## 2.6
 
 * Extend import / export functionalities
+
+## 2.7
+
+* Support 3D-Vector objects
