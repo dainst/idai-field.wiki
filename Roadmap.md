@@ -4,7 +4,7 @@
 
 ## 2.5
 
-* Improve UX (user experience
+* Improve UX (user experience)
 
 ## 2.6
 
