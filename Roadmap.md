@@ -4,7 +4,7 @@
 
 ## 2.5
 
-* Improve user experience
+* Improve user experience (editing)
 
 ## 2.6
 
