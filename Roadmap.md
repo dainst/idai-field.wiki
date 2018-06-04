@@ -8,4 +8,4 @@
 
 ## 2.6
 
-* Extend import / export functionalities
+* Extend import and export functionalities
