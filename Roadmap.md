@@ -12,4 +12,4 @@
 
 ## 2.7
 
-* Support 3D-Vector objects
+* Support 3D resources
