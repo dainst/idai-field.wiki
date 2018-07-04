@@ -1,6 +1,6 @@
 ## 2.5
 
-* Support to match specific fields ins search
+* Support to match specific fields in search
 
 ## 2.6
 
