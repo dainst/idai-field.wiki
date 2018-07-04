@@ -1,11 +1,11 @@
-## 2.4
-
-* Improve and extend search
-
 ## 2.5
 
-* Improve user experience
+* Support to match specific fields ins search
 
 ## 2.6
 
-* Extend import and export functionalities
+* Support time groupings in matrix
+
+## 2.7
+
+* Improve usability
