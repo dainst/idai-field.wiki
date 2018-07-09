@@ -1,10 +1,9 @@
 ## 2.5
 
 * Support to match specific fields in search
-
-## 2.6
-
 * Support time groupings in matrix
+
+Estimated release date: 20.08.2018
 
 ## 2.7
 
