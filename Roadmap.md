@@ -5,6 +5,6 @@
 
 Estimated release date: 20.08.2018
 
-## 2.7
+## 2.6
 
 * Improve usability
