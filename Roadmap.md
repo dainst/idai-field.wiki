@@ -3,7 +3,7 @@
 * Support to match specific fields in search
 * Support time groupings in matrix
 
-Estimated release date: 20.08.2018
+Estimated release date: 20. August
 
 ## 2.6
 
