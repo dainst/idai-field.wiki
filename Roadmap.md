@@ -1,10 +1,10 @@
-## 2.5
+## 2.7
 
-* Support to match specific fields in search
-* Support time groupings in matrix
+* Performance improvements
+* Merge import option
 
-Estimated release date: August 20th, 2018
 
-## 2.6
+## 2.8
 
-* Improve usability
+* English translation of interface
+* Place hierarchy
