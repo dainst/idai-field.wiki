@@ -1,10 +1,5 @@
-## 2.7
+## 2.9
 
-* Performance improvements
-* Merge import option
-
-
-## 2.8
-
-* English translation of interface
-* Place hierarchy
+* Shapefile import/export
+* Extended import options
+* Extended field specific search
