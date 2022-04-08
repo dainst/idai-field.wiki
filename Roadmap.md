@@ -1,11 +1,11 @@
-# v3.0 (Ende März 2022)
+# v3.0 (Anfang April 2022)
 * Konfigurationseditor
-  * Custom Feld-Gruppen in iDAI.field Client
-  * Synchronisation von Projektkonfiguration, Wertelisten und Typenkatalogen
+  * Benutzerdefinierte Feld-Gruppen in iDAI.field Client
+  * Synchronisation von Projektkonfiguration (inkl. Wertelisten)
 * Synchronisation hochaufgelöster Bilder
-* User-Verwaltung iDAI.field Server inkl. Eingabe von Username in Client
+* iDAI.field Server
 
-# v.3.1 (Sommer 2022)
+# v3.1 (Sommer 2022)
 * iDAI.field Web
   * Anzeige von Projektkatalogen
   * Stabile-URL-Abfragen
