@@ -1,23 +1,16 @@
-# v3.0 (Anfang April 2022)
-* Konfigurationseditor
-  * Benutzerdefinierte Feld-Gruppen in iDAI.field Client
-  * Synchronisation von Projektkonfiguration (inkl. Wertelisten)
-* Synchronisation hochaufgelöster Bilder
-* iDAI.field Server
-
 # v3.1 (Sommer 2022)
 * iDAI.field Web
   * Anzeige von Projektkatalogen
   * Stabile-URL-Abfragen
-* Sammelfundaufnahme in iDAI.field Client
+* Sammelfundaufnahme in Field Desktop
 * Abbildung von Plana / Abhüben und Profilen
 
 # Backlog
 * Feld-Tagebücher
-  * Filestore in iDAI.field Client / Dokumentenverwaltung
+  * Filestore in Field Desktop / Dokumentenverwaltung
   * Abbildung von Workflows 
   * Tagebuchansicht
-* 3D-Objektviewer in iDAI.field Client & iDAI.field Web
+* 3D-Objektviewer in Field Desktop & iDAI.field Web
 * Vermessungsdaten
   * Bessere Abbildung von Vermessungsdaten (z.B. Referenzpunkte …)
   * Bessere Metadaten zu Koordinatensystemen
