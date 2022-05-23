@@ -1,11 +1,12 @@
 # v3.1 (Sommer 2022)
-* iDAI.field Web
-  * Anzeige von Projektkatalogen
-  * Stabile-URL-Abfragen
 * Sammelfundaufnahme in Field Desktop
+* Mehrsprachigkeit in Freitextfeldern
+* Erweiterte Optionen bei der Bildsynchronisation
 * Abbildung von Plana / Abhüben und Profilen
 
 # Backlog
+* iDAI.field Web
+  * Anzeige von Projektkatalogen
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
   * Abbildung von Workflows 
