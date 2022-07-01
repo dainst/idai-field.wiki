@@ -1,7 +1,9 @@
-# v3.1 (Sommer 2022)
-* Sammelfundaufnahme in Field Desktop
-* Mehrsprachigkeit in Freitextfeldern
+# v3.1
 * Erweiterte Optionen bei der Bildsynchronisation
+
+# v3.2
+* Mehrsprachigkeit in Freitextfeldern
+* Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
 
 # Backlog
