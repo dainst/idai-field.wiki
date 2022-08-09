@@ -10,6 +10,10 @@ The German Archaeological Institute’s ([DAI](https://www.dainst.org)) new take
 
 You can install the latest version of Field Desktop by downloading it from the [GitHub releases page](https://github.com/dainst/idai-field/releases/latest). Choose the installer for your operating system (**MacOS**, **Windows** or **Linux**).
 
+### Manual
+
+See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.0.4/desktop/src/manual/manual.en.md).
+
 ## FieldHub
 
 ### Installation
