@@ -231,4 +231,8 @@ flowchart LR;
     style G fill:#008B00
 ```
 
+# Post-project data usage
 
+After field research documentation has been created using [Field Desktop](desktop), there are several ways to process or publish your data.
+* Export CSV/GeoJSON/Shapefiles from within the Field Desktop application.
+* Access the underlying CouchDB (FieldHub) or PouchDB (Field Desktop) directly. CouchDB provides its own [Rest API](https://docs.couchdb.org/en/3.2.0/api/index.html), but there also exist native libraries like [sofa](https://github.com/ropensci/sofa) for [R](https://www.r-project.org). An example sofa implementation by [Lisa Steinmann](https://orcid.org/0000-0002-2215-1243) can be found [here](https://github.com/lsteinmann/idaifieldR).
