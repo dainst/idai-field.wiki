@@ -144,7 +144,7 @@ Removes user with name `<user_name>` from project with name `<project_name>`.
 
 Here are some network topologies currently in use.
 
-## Syncing between <span style="color: #008B00;">Field Desktop</span> installations only
+## <span style="color: #008B00;">Field Desktop</span> installations only
 
 This setup does not require a FieldHub server installation. All researchers sync between their machines (laptops or desktop PCs) directly.
 
@@ -164,7 +164,7 @@ flowchart LR;
     style E fill:#008B00
 ```
 
-## Syncing between <span style="color: #008B00;">Field Desktop</span> installations and institution's <span style="color: #00008B;">FieldHub</span> server
+## <span style="color: #008B00;">Field Desktop</span> installations and institution's <span style="color: #00008B;">FieldHub</span> server
 
 If your institution wants to collect all research data centrally, you may setup a FieldHub server instance and let all your researchers sync to it.
 
@@ -183,7 +183,7 @@ flowchart LR;
     style D fill:#008B00
 ```
 
-## Using a <span style="color: #008B00;">Field Desktop</span> installation as a pseudo proxy server
+## <span style="color: #008B00;">Field Desktop</span> installation as a pseudo proxy server
 
 If bandwidth is a concern on excavation, you may also use a desktop PC or laptop on site running Field Desktop as a local 'pseudo server' to collect data and facilitate syncing to your institution's FieldHub server. This will reduce redundant upload/download bandwith usage compared to the topology variant above.
 
