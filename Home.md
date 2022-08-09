@@ -50,11 +50,11 @@ If you are already running your own CouchDB, you can install FieldHub alongside 
 The Docker images are currently hosted in the Github Container Registry: https://github.com/dainst/idai-field/pkgs/container/field_hub.
 
 **Environment variables**
-* HOST, the host domain you will run the application from, for example "server.field.idai.world". (required)
-* SECRET_KEY_BASE, see https://hexdocs.pm/phoenix/deployment.html#handling-of-your-application-secrets (required)
-* COUCHDB_URL, base url to your CouchDB installation, for example "http://example.com:5984". (required)
-* COUCHDB_ADMIN_NAME, admin username for the CouchDB (optional, required for FieldHub CLI scripts)
-* COUCHDB_ADMIN_PASSWORD, admin password for the CouchDB (optional, required for FieldHub CLI scripts)
+* HOST, the host domain you will run the application from, for example "server.field.idai.world".
+* SECRET_KEY_BASE, see https://hexdocs.pm/phoenix/deployment.html#handling-of-your-application-secrets.
+* COUCHDB_URL, base url to your CouchDB installation, for example "http://example.com:5984".
+* COUCHDB_ADMIN_NAME, admin username for the CouchDB.
+* COUCHDB_ADMIN_PASSWORD, admin password for the CouchDB.
 
 **Volumes**
 
