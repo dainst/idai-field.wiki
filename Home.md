@@ -54,7 +54,7 @@ The Docker images are currently hosted in the Github Container Registry: https:/
 
 **Volumes**
 
-The FieldHub application will save images at `/files` within the container. If you want to make the images persistent, you should therefore mount a host volume accordingly.
+The FieldHub application will save images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly.
 
 See also the [deployment example](./deployment_example/).
 
