@@ -90,7 +90,7 @@ To call the CLI functions (from within your FieldHub docker container) use the p
 For example add a user by running:
 
 ```
-/app/bin/field_hub eval 'FieldHub.CLI.create_user("simon_hohl", "very_secret_password")'
+/app/bin/field_hub eval 'FieldHub.CLI.create_project_with_default_user("my_project", "very_secret_password")'
 ```
 
 ### Available commands
