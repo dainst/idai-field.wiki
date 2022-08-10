@@ -28,7 +28,7 @@ See the application's internal [manual](https://github.com/dainst/idai-field/blo
 
 # FieldHub
 
-FieldHub serves as a central synchronisation server for [Field Desktop](../desktop) clients.
+FieldHub may serve as a central synchronisation server for [Field Desktop](../desktop) clients used by your institution.
 
 There are two aspects to syncing Field data:
 1. Image data
