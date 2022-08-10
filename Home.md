@@ -93,7 +93,7 @@ For example add a user by running:
 /app/bin/field_hub eval 'FieldHub.CLI.create_project_with_default_user("my_project", "very_secret_password")'
 ```
 
-### Available commands
+### Core commands
 
 `FieldHub.CLI.setup_couchdb_single_node()`
 
