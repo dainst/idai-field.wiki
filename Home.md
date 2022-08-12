@@ -1,4 +1,4 @@
-The German Archaeological Institute’s ([DAI](https://www.dainst.org)) new take on a field research documentation system. 
+The German Archaeological Institute’s ([DAI](https://www.dainst.org)) take on a field research documentation system. 
 
 # Introduction
 
