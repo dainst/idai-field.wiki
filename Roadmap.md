@@ -1,8 +1,8 @@
 # v3.1
 * Erweiterte Optionen bei der Bildsynchronisation
+* Mehrsprachigkeit in Freitextfeldern
 
 # v3.2
-* Mehrsprachigkeit in Freitextfeldern
 * Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
 
