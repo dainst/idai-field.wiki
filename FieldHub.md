@@ -1,5 +1,3 @@
-# FieldHub
-
 FieldHub may serve as a central synchronisation server for different projects using [Field Desktop](../desktop) clients.
 
 In general there are two aspects to syncing Field data:
@@ -10,18 +8,18 @@ Image data is saved as files directly in filesystem, while everything else resid
 
 If you are already running your own CouchDB, you can install FieldHub alongside by setting its environment variables accordingly (see below). Each projects creates its own database within CouchDB.
 
-## Installation
+# Installation
 
-### Recommended server specification
+## Recommended server specification
 
 FieldHub is not that resource hungry when it comes to CPU and RAM usage. Your main concern should probably be the available hard drive space: Projects may produce a lot of high resolution images, so plan accordingly.
 
-### Prerequisites
+## Prerequisites
 
 * [Docker](https://www.docker.com/)
 * CouchDB installation
 
-### Deployment
+## Deployment
 
 The Docker images are currently hosted in the Github Container Registry: https://github.com/dainst/idai-field/pkgs/container/field_hub.
 
@@ -38,7 +36,7 @@ The FieldHub application will save synced images at `/files` within the Docker c
 
 See also the [deployment example](https://github.com/dainst/idai-field/tree/master/server/deployment_example).
 
-### First steps
+## First steps
 
 _(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Client to the server, the server database and images will get updated to the Field Client project state.)_
 
@@ -51,11 +49,11 @@ _(If you have an existing project in your Field Client, you also have to create 
 
 Afterwards you should be able to use the credentials to sync your Field Client with the server.
 
-## Manual
+# Manual
 
 The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.1.0/server/lib/field_hub/cli.ex) module implements a range of CLI functions.
 
-### General usage
+## General usage
 
 To call the CLI functions (from within your FieldHub docker container) use the pattern:
 
@@ -69,7 +67,7 @@ For example add a new project by running:
 /app/bin/field_hub eval 'FieldHub.CLI.create_project_with_default_user("my_project", "very_secret_password")'
 ```
 
-### Core commands
+## Core commands
 
 `FieldHub.CLI.setup_couchdb_single_node()`
 
@@ -87,15 +85,15 @@ Creates a project with name `<project_name>`, adds a user with name `<project_na
 
 Sets new password `<user_password>` for user with name `<user_name>`.
 
-## Creating backups
+# Creating backups
 
 Creating regular backups is recommended.
 
-### Database 
+## Database 
 
 To backup CouchDB, please refer to its official [documentation](https://docs.couchdb.org/en/stable/maintenance/backups.html).
 
-### Image files
+## Image files
 As described in the [deployment](#deployment) section, files are stored at `/files` within the Docker container. 
 
 __In general, you should always mount a Docker volume at `/files` to avoid data loss when containers are recreated.__
@@ -103,7 +101,7 @@ __In general, you should always mount a Docker volume at `/files` to avoid data 
 FieldHub never discards image data: If FieldHub receives a `delete` request while syncing, the original file is kept and FieldHub creates an empty file of the same name with
 a tombstone suffix (`<file UUID>.deleted`). Afterwards, FieldHub will treat the file as deleted while syncing.
 
-## Restoring backups
+# Restoring backups
 
 Restoring backups under the same project name is tricky, because as long as one person still uses the old state and is actively syncing with FieldHub, the syncing logic will just fast forward from your restored backup to that person's state. We recommend therefore to restore backups with a new or updated project name. 
 
