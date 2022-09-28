@@ -26,10 +26,6 @@ You can install the latest version of Field Desktop by downloading it from the [
 
 See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.0.4/desktop/src/manual/manual.en.md).
 
-# FieldHub
-
-See the [FieldHub](FieldHub) page.
-
 # Syncing network examples
 
 Here are some network topologies currently in use.
