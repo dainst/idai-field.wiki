@@ -28,7 +28,7 @@ See the application's internal [manual](https://github.com/dainst/idai-field/blo
 
 # FieldHub
 
-See the [FieldHub](FieldHub.md) page.
+See the [FieldHub](FieldHub) page.
 
 # Syncing network examples
 
