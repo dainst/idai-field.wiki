@@ -36,7 +36,7 @@ Here are some network topologies currently in use.
 
 ## <span style="color: #008B00;">Field Desktop</span> installations only
 
-This setup does not require a FieldHub server installation. All researchers sync between their machines (laptops or desktop PCs) directly.
+This setup does not require a FieldHub server installation. All researchers sync between their machines (laptops or desktop PCs) via local area network.
 
 ```mermaid
 flowchart LR;
