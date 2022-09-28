@@ -1,1 +1,1 @@
-You can join the user mailing list [idaifield2-user@dainst.de](mailto:idaifield2-user@dainst.de): [Sign up](https://lists.fu-berlin.de/listinfo/idaifield2-user)
+You can join the user mailing list idaifield2-user@dainst.de: [Sign up](https://lists.fu-berlin.de/listinfo/idaifield2-user)
