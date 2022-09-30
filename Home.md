@@ -6,11 +6,10 @@ Combining features of GIS, photo management, and database management systems in 
 
 The main application is currently Field Desktop, with Field Mobile as an upcoming alternative still in early development. For the time being, if you are a researcher interested in using Field, we would suggest to first have a look at [Field Desktop](#Field-Desktop).
 
-While it is possible to run just one Field Desktop installation for your project on a single machine, the strength of Field is its capability for automatic database- and filesyncing between different Field Desktop installations.
+While it is possible to run just one Field Desktop installation for your project on a single machine, the strength of Field is its capability for automatic database- and filesyncing between different Field Desktop installations. You find some examples for syncing setups [below](#Syncing-network-examples).
 
 For institutions that consider using Field, we would recommend setting up [FieldHub](FieldHub) as a central server that serves as a centralized syncing target for all your researchers.
 
-You find some examples for syncing setups [below](#Syncing-network-examples).
 
 # Field Desktop
 
