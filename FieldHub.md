@@ -6,7 +6,7 @@ In general there are two aspects to syncing Field data:
 
 Image data is saved as files directly in filesystem, while everything else resides in a [CouchDB](https://couchdb.apache.org/) (FieldHub) or [PouchDB](https://pouchdb.com/) (Field Desktop). FieldHub serves as a simple reverse proxy to a CouchDB installation, because CouchDB and PouchDB are able to sync database states out of the box (see its official [documentation](https://docs.couchdb.org/en/stable/replication/index.html)). Besides this reverse proxy, the FieldHub application implements the image file syncing logic.
 
-If you are already running your own CouchDB, you can install FieldHub alongside by setting its environment variables accordingly (see below). Each projects creates its own database within CouchDB.
+If you are already running your own CouchDB, you can install FieldHub alongside by setting its environment variables accordingly (see below). Each project creates its own database within CouchDB.
 
 # Installation
 
