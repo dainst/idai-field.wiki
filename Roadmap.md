@@ -1,6 +1,7 @@
 # Backlog
 * Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
+* Differenzierte Projektmitarbeiterverwaltung
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
   * Abbildung von Workflows 
@@ -15,6 +16,5 @@
   * Versionierung von Projektständen
 * Export von Reports
 * Farbmanagement
-* Differenzierte Projektmitarbeiterverwaltung
 * Im- und Export von Archivpaketen
 * 3D-Karte
