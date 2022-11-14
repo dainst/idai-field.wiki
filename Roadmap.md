@@ -18,3 +18,4 @@
 * Farbmanagement
 * Im- und Export von Archivpaketen
 * 3D-Karte
+* Benutzerdefinierte Relationen
