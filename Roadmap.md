@@ -25,3 +25,4 @@
 * Überarbeitung der Matrix
   * Korrekte Anzeige von Perioden/Phasen
   * Maßnahmenübergreifende Matrix
+* Provenienz von Geodaten dokumentieren
