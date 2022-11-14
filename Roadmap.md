@@ -2,7 +2,7 @@
 * Sammelfundaufnahme
 * Feldgruppierungen mit Wiederholfunktion
 * Abbildung von Plana / Abhüben und Profilen
-* Differenzierte Projektmitarbeiterverwaltung
+* Differenzierte Projektmitarbeiterverwaltung (Zugriff- Rollenmanagement)
 * Gleichzeitiges Editieren mehrerer Ressourcen
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
