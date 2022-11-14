@@ -27,3 +27,4 @@
   * Maßnahmenübergreifende Matrix
   * Layout manuell korrigieren
 * Provenienz von Geodaten dokumentieren
+* Erweiteretes Projekterstellungsmenü (Wizard)
