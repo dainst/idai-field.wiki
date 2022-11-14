@@ -3,6 +3,7 @@
 * Feldgruppierungen mit Wiederholfunktion
 * Abbildung von Plana / Abhüben und Profilen
 * Differenzierte Projektmitarbeiterverwaltung
+* Gleichzeitiges Editieren mehrerer Ressourcen
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
   * Abbildung von Workflows 
