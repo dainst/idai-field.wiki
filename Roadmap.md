@@ -21,3 +21,5 @@
 * Benutzerdefinierte Relationen
 * Änderungshistorie Datensätze
 * Überarbeitung der Matrix
+  * Korrekte Anzeige von Perioden/Phasen
+  * Maßnahmenübergreifende Matrix
