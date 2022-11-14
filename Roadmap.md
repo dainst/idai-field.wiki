@@ -1,10 +1,6 @@
-# v3.2
+# Backlog
 * Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
-
-# Backlog
-* iDAI.field Web
-  * Anzeige von Projektkatalogen
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
   * Abbildung von Workflows 
