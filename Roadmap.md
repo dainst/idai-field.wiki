@@ -20,3 +20,4 @@
 * 3D-Karte
 * Benutzerdefinierte Relationen
 * Änderungshistorie Datensätze
+* Überarbeitung der Matrix
