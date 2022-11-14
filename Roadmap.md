@@ -16,6 +16,7 @@
 * iDAI.field Web
   * Projekt- und kategorieabhängige Filter
   * Versionierung von Projektständen
+* Warnung bei Dateninkonsistenzen (Werte nicht in Wertelisten, Feldinhalt passt nicht zum Eingabetyp, doppelte Identifier)
 * Export von Reports
 * Farbmanagement
 * Im- und Export von Archivpaketen
