@@ -1,5 +1,6 @@
 # Backlog
 * Sammelfundaufnahme
+* Feldgruppierungen mit Wiederholfunktion
 * Abbildung von Plana / Abhüben und Profilen
 * Differenzierte Projektmitarbeiterverwaltung
 * Feld-Tagebücher
