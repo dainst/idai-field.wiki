@@ -28,4 +28,6 @@
   * Maßnahmenübergreifende Matrix
   * Layout manuell korrigieren
 * Provenienz von Geodaten dokumentieren
-* Erweiteretes Projekterstellungsmenü (Wizard)
+* Erweitertes Projekterstellungsmenü (Wizard)
+* Verbesserte Listenansicht mit konfigurierbarer Feldansicht
+* Anpinnen von Ressourceninformationen zum Vergleich
