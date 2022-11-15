@@ -31,3 +31,4 @@
 * Erweitertes Projekterstellungsmenü (Wizard)
 * Verbesserte Listenansicht mit konfigurierbarer Feldansicht
 * Anpinnen von Ressourceninformationen zum Vergleich
+* iDAI.field: Import von Geopackages
