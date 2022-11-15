@@ -18,7 +18,7 @@
   * Versionierung von Projektständen
 * Warnung bei Dateninkonsistenzen (Werte nicht in Wertelisten, Feldinhalt passt nicht zum Eingabetyp, doppelte Identifier)
 * Export von Reports
-* Farbmanagement
+* Farbmanagement (objektive Farbbeschreibungen für iDAI.field)
 * Im- und Export von Archivpaketen
 * 3D-Karte
 * Benutzerdefinierte Relationen
