@@ -33,3 +33,4 @@
 * Anpinnen von Ressourceninformationen zum Vergleich
 * iDAI.field: Besserer Austausch von Geodaten
 * Export und import von Konfigurationsdateien
+* Füllung von Polygonen ausblendbar, oder Polylinien schließbar machen
