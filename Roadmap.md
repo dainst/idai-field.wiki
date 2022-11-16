@@ -1,6 +1,6 @@
 # Backlog
-* Sammelfundaufnahme
 * Feldgruppierungen mit Wiederholfunktion
+* Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
 * Differenzierte Projektmitarbeiterverwaltung (Zugriff- Rollenmanagement)
 * Gleichzeitiges Editieren mehrerer Ressourcen
@@ -9,6 +9,7 @@
   * Abbildung von Workflows 
   * Tagebuchansicht
 * 3D-Objektviewer in Field Desktop & iDAI.field Web
+* 3D-Karte
 * Vermessungsdaten
   * Bessere Abbildung von Vermessungsdaten (z.B. Referenzpunkte …)
   * Bessere Metadaten zu Koordinatensystemen
@@ -20,7 +21,6 @@
 * Export von Reports
 * Farbmanagement (objektive Farbbeschreibungen für iDAI.field)
 * Im- und Export von Archivpaketen
-* 3D-Karte
 * Benutzerdefinierte Relationen
 * Änderungshistorie Datensätze
 * Überarbeitung der Matrix
