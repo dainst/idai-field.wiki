@@ -29,6 +29,8 @@ The Docker images are currently hosted in the Github Container Registry: https:/
 * COUCHDB_URL, base url to your CouchDB installation, for example "http://example.com:5984".
 * COUCHDB_ADMIN_NAME, admin username for the CouchDB.
 * COUCHDB_ADMIN_PASSWORD, admin password for the CouchDB.
+* COUCHDB_USER_NAME, application user name used by FieldHub. The user will be created if you run the setup command.
+* COUCHDB_USER_PASSWORD, application user password used by FieldHub.
 
 **Volumes**
 
@@ -40,8 +42,8 @@ See also the [deployment example](https://github.com/dainst/idai-field/tree/mast
 
 _(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Client to the server, the server database and images will get updated to the Field Client project state.)_
 
-- If your CouchDB is a new installation and not initialized yet, you should run the corresponding [CLI](#manual) command `setup_couchdb_single_node()`.
-- Create one or more projects. It is expected that each project and its user have the same name. The easiest way to create an empty project is running one of the `create_project_with_default_user(..)` commands. This will achieve 4 things:
+- First you should run the setup [CLI](#manual) command `setup()`.
+- Create one or more projects. It is expected that each project and its user have the same name. The easiest way to create an empty project is running one of the `create(..)` commands. This will achieve 4 things:
   - Create an empty database with the given name
   - Create a user with the same name and a password
   - Add the user as a member of the newly created database
@@ -51,7 +53,7 @@ Afterwards you should be able to use the credentials to sync your Field Client w
 
 # Manual
 
-The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.1.0/server/lib/field_hub/cli.ex) module implements a range of CLI functions.
+The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.2.0/server/lib/field_hub/cli.ex) module implements a range of CLI functions.
 
 ## General usage
 
@@ -64,7 +66,7 @@ To call the CLI functions (from within your FieldHub docker container) use the p
 For example add a new project by running:
 
 ```
-/app/bin/field_hub eval 'FieldHub.CLI.create_project_with_default_user("my_project", "very_secret_password")'
+/app/bin/field_hub eval 'FieldHub.CLI.project("my_project", "very_secret_password")'
 ```
 
 ## Core commands
