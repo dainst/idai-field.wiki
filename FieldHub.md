@@ -69,17 +69,36 @@ For example add a new project by running:
 
 ## Core commands
 
-`FieldHub.CLI.setup_couchdb_single_node()`
+`FieldHub.CLI.setup()`
 
-Runs a basic single node setup for CouchDB, required only if your CouchDB has not been initialized at all.
+Runs the basic setup that will
+- Initialize the CouchDB in single node mode (if not already initialized).
+- Create the application internal user (if not already present).
+- Set the application user as a member to all (non-system) databases in the CouchDB.
 
-`FieldHub.CLI.create_project_with_default_user("<project_name>", "<user_password>")`
+`FieldHub.CLI.create_project("<project_name>", "<user_password>")`
 
 Creates a project with name `<project_name>`, adds a user with name `<project_name>` and password `<user_password>`.
 
-`FieldHub.CLI.create_project_with_default_user("<project_name>")`
+`FieldHub.CLI.create_project("<project_name>")`
 
 Creates a project with name `<project_name>`, adds a user with name `<project_name>` and a random password (make sure to write it down).
+
+`FieldHub.CLI.delete_project("<project_name>")`
+
+Deletes the specified project's database, while currently keeping all files that have been uploaded.
+
+`FieldHub.CLI.get_project_statistics("<project_name>")`
+
+Prints statistics about the given project (number of documents in the database, uploaded files...).
+
+`FieldHub.CLI.get_project_statistics()`
+
+Prints statistics about the _all_ projects (number of documents in the database, uploaded files...)
+
+`FieldHub.CLI.get_project_issues("<project_name>")`
+
+Prints issues with the given project (for example missing original images), that project members should fix before publication.
 
 `FieldHub.CLI.set_password("<user_name>", "<user_password>")`
 
