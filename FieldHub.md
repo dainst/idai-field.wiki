@@ -42,12 +42,11 @@ See also the [deployment example](https://github.com/dainst/idai-field/tree/mast
 
 _(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Client to the server, the server database and images will get updated to the Field Client project state.)_
 
-- First you should run the setup [CLI](#manual) command `setup()`.
-- Create one or more projects. It is expected that each project and its user have the same name. The easiest way to create an empty project is running one of the `create_project(..)` commands. This will achieve 4 things:
-  - Create an empty database with the given name
-  - Create a user with the same name and a password
-  - Add the user as a member of the newly created database
-  - Create the image file directories in the filesystem
+- First you should run the setup [CLI](#manual) command `setup()`: 
+```
+/app/bin/field_hub eval 'FieldHub.CLI.setup()'.
+```
+- Now you should be able to login the web interface with your CouchDB credentials and create one or more projects.
 
 Afterwards you should be able to use the credentials to sync your Field Client with the server.
 
