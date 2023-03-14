@@ -48,7 +48,7 @@ _(If you have an existing project in your Field Client, you also have to create 
 ```
 - Now you should be able to login the web interface with your CouchDB credentials and create one or more projects.
 
-Afterwards you should be able to use the credentials to sync your Field Client with the server.
+Afterwards you should be able to use the project password to sync your Field Desktop Client with the server.
 
 # Manual
 
