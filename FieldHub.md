@@ -44,7 +44,7 @@ _(If you have an existing project in your Field Client, you also have to create 
 
 - First you should run the setup [CLI](#manual) command `setup()`: 
 ```
-/app/bin/field_hub eval 'FieldHub.CLI.setup()'.
+/app/bin/field_hub eval 'FieldHub.CLI.setup()'
 ```
 - Now you should be able to login the web interface with your CouchDB credentials and create one or more projects.
 
