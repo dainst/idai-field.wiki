@@ -59,7 +59,7 @@ The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.2.0/ser
 To call the CLI functions (from within your FieldHub docker container) use the pattern:
 
 ```
-/app/bin/field_hub eval 'FieldHub.CLI.<function_name>("<string parameter>")'.
+/app/bin/field_hub eval 'FieldHub.CLI.<function_name>("<string parameter>")'
 ```
 
 For example add a new project by running:
