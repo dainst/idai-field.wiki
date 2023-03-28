@@ -40,17 +40,17 @@ See also the [deployment example](https://github.com/dainst/idai-field/tree/mast
 
 ## First steps
 
-_(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Client to the server, the server database and images will get updated to the Field Client project state.)_
+_(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Desktop to the server, the server database and images will get updated to the Field Desktop's project state.)_
 
 - First you should run the setup [CLI](#manual) command `setup()`: 
 ```
 /app/bin/field_hub eval 'FieldHub.CLI.setup()'
 ```
-- Now you should be able to login the web interface with your CouchDB credentials and create one or more projects.
+- Now you should be able to login the web interface with your CouchDB admin credentials and create one or more projects.
 
 Afterwards you should be able to use the project password to sync your Field Desktop Client with the server.
 
-# Manual
+# Command Line Interface (CLI)
 
 The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.2.0/server/lib/field_hub/cli.ex) module implements a range of CLI functions.
 
