@@ -1,6 +1,5 @@
 # Backlog
 * Feldgruppierungen mit Wiederholfunktion
-* Sammelfundaufnahme
 * Abbildung von Plana / Abhüben und Profilen
 * Differenzierte Projektmitarbeiterverwaltung (Zugriff- Rollenmanagement)
 * Gleichzeitiges Editieren mehrerer Ressourcen
