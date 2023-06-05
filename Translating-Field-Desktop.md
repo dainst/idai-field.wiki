@@ -49,7 +49,7 @@ Next, create an issue in the [Field Desktop repository](https://github.com/dains
 The manual is currently available [here](https://github.com/dainst/idai-field/tree/master/desktop/src/manual). It is not managed by Weblate and has to be translated separately at the moment.
 
 ## Problems and questions
-Please feel free to point out any problems with the English or German translations or create an [issue](https://github.com/dainst/idai-field/issues) to make the development team aware of any mistakes.  
+Please feel free to point out any problems with the English or German translations and create an [issue](https://github.com/dainst/idai-field/issues) to make the development team aware of any mistakes.  
 
 
 
