@@ -31,11 +31,11 @@ To get the right to translate into a certain language, registration is required.
 
 After successful registration, you will be sent a confirmation link. Follow the link to confirm your registration and login to your account. 
 
-Next, create an issue in the [Field Desktop repository](https://github.com/dainst/idai-field). Please tell us your username and which Languages you want to translate into, see screenshot. Use the label "translation" as shown below. 
+## Create an issue for the languages you want to translate in
+
+Next, create an issue in the [Field Desktop repository](https://github.com/dainst/idai-field). Please tell us your Weblate username and which languages you want to translate into, see screenshot. Use the label "translation" as shown below. 
 ![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)
 
-
-## Create an issue for the area you want to translate in
 
 ## Translate!
 
