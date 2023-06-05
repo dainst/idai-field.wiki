@@ -25,21 +25,23 @@ All the components besides the manual (see below) are listed here.
 Additionally the [Sample data](https://weblate.dainst.org/projects/field-desktop/sample-data/) can be translated as well.
 The [glossary](https://weblate.dainst.org/projects/field-desktop/glossary/) can be used to ensure consistency of translations across components.
 
-## Register to weblate
+## How to participate
+
+### 1. Register to weblate
 To get the right to translate into a certain language, registration is required. If you have any questions about the registration process feel free to contact the development team, but there is nothing out of the ordinary here.
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/a9b944b4-ebe0-4763-a8fd-69aa04e41d93)
 
 After successful registration, you will be sent a confirmation link. Follow the link to confirm your registration and login to your account. 
 
-## Create an issue for the languages you want to translate in
+### 2. Create an issue for the languages you want to translate in
 
 Next, create an issue in the [Field Desktop repository](https://github.com/dainst/idai-field). Please tell us your Weblate username and which languages you want to translate into, see screenshot. Use the label "translation" as shown below. 
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)
 
 
-## Translate!
+### 3. Translate!
 
 
 ## Translations of Field Desktop's manual
