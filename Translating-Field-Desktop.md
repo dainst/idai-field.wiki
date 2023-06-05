@@ -44,7 +44,7 @@ Next, create an issue in the [Field Desktop repository](https://github.com/dains
 ### 3. Translate!
 
 
-## Translations of Field Desktop's manual
+## Translating the user manual
 
 The manual is currently available [here](https://github.com/dainst/idai-field/tree/master/desktop/src/manual). It is not managed by Weblate and has to be translated separately at the moment.
 
