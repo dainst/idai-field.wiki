@@ -25,6 +25,10 @@ You can install the latest version of Field Desktop by downloading it from the [
 
 See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.1.0/desktop/src/manual/manual.en.md).
 
+## Translations
+
+If you would like to help translate Field Desktop into another language, please see [this Wiki page](Translating-Field-Desktop).
+
 # Syncing network examples
 
 Here are some network topologies currently in use.
