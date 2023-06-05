@@ -27,7 +27,7 @@ The [glossary](https://weblate.dainst.org/projects/field-desktop/glossary/) can 
 
 ## How to participate
 
-### 1. Register to weblate
+### 1. Register to Weblate
 To get the right to translate into a certain language, registration is required. If you have any questions about the registration process feel free to contact the development team, but there is nothing out of the ordinary here.
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/a9b944b4-ebe0-4763-a8fd-69aa04e41d93)
