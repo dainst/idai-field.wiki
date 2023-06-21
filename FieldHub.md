@@ -87,7 +87,11 @@ Creates a project with name `<project_name>`, adds a user with name `<project_na
 
 `FieldHub.CLI.delete_project("<project_name>")`
 
-Deletes the specified project's database, while currently keeping all files that have been uploaded.
+Deletes the specified project's database, while keeping all files that have been uploaded.
+
+`FieldHub.CLI.delete_project("<project_name>", true)`
+
+Deletes the specified project's database and all uploaded files.
 
 `FieldHub.CLI.get_project_statistics("<project_name>")`
 
