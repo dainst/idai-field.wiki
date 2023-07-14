@@ -34,19 +34,38 @@ To get the right to translate into a certain language, registration is required.
 
 After successful registration, you will be sent a confirmation link. Follow the link to confirm your registration and login to your account. 
 
-### 2. Create an issue for the languages you want to translate in
+### 2. Create an issue for the language(es) you want to translate in
 
 Next, create an issue in the [Field Desktop repository](https://github.com/dainst/idai-field). Please tell us your Weblate username and which languages you want to translate into, see screenshot. Use the label "translation" as shown below. 
 
-![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)
+![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)eb
+One of the admins will add you to the groups as quickly as possible so you can start. 
+
+If you want to become an admin for the language, mention this in the issue as well. Admins will be able to review the translations and be responsible for responding when a new version of Field Desktop is released. 
 
 
 ### 3. Translate!
 
+Pick the language that you are translating (if you have more than one and pick an option to start with. The navigation options all have an explainatory pop up text, that appears when you hover over the icon. 
+
+![image](https://github.com/dainst/idai-field/assets/29372760/9cad8d6b-d9bc-4c7c-8d0f-4113b4d89fb1)
+
+Under "Strings status" you can see the unfinished strings, and strings marked for edit. If you click on "Untranslated strings" you will see all untranslated strings in this specific language. Clicking on "Browse" lets you look through the strings, "Translate" brings you into translation-mode and "Zen" changes into zenmode. In nenmode you see all items that are to be displayed in one list that can be scrolled through without switching the page. This mode is also useful for translating (see below). 
+
+The most important parts of the application are the User interface, the Application window and the Application initialization. The Core Configuration should also be translated, but will be not grow with every version.
+
+When there are new terms added to the application window, they will show up on the top. When you click on "Translate" 
+
+![image](https://github.com/dainst/idai-field/assets/29372760/8512d5f3-90ed-4547-9348-ff1bdf331b99)
+
+#Todo: explain navigation; add screenshot of zen mode 
+
+#Todo: add glossary terms
+
 
 ## Translating the user manual
 
-The manual is currently available [here](https://github.com/dainst/idai-field/tree/master/desktop/src/manual). It is not managed by Weblate and has to be translated separately at the moment.
+The manual is currently available [here](https://github.com/dainst/idai-field/tree/master/desktop/src/manual). It is not managed by Weblate and has to be translated separately at the moment. If you are interested in offering a translation don't hesitate to contact the team!
 
 ## Problems and questions
 Please feel free to point out any problems with the English or German translations and create an [issue](https://github.com/dainst/idai-field/issues) to make the development team aware of any mistakes.  
