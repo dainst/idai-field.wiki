@@ -58,7 +58,19 @@ When there are new terms added to the application window, they will show up on t
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/8512d5f3-90ed-4547-9348-ff1bdf331b99)
 
-#Todo: explain navigation; add screenshot of zen mode 
+#### Navigation options while translating 
+At the top of the page, the options display 1/50 strings in this section (see screenshots), besides that are the option to go to the beginning, back and to the next string or to the last one. Besides the basic navigation options at the top of the page, there is a search bar. Besides typing in a word to search for (which is searched within the translation, the key and also the language translated from) you have a lot of options here to filter the strings with, like string:needs-editing shows all strings that were flagged with "needs editing". The results of a search are shown and can be navigated through. If no results are available, a message will appear that no strings were found. 
+![image](https://github.com/dainst/idai-field/assets/29372760/7dbee389-80a9-46cc-8fe7-ddf5fdd9ac4c)
+
+In the translation window (note the top-right option to create a permalink to this item) the first part in the example (see screenshot) displays the german translation of the key, which is displayed at the top right. Besides the German there is a button to copy the string to the clipboard and right beside it one that clones the string into the translation (English in the example). 
+![image](https://github.com/dainst/idai-field/assets/29372760/1fcefbe6-e96f-4adb-a5d1-2681d6210b6f)
+
+Right below the translation of the language you are translating into is displayed, every translation can be flagged with "Needs editing". They are automatically flagged as needing editing, when the original (German) string has changed or it has been lagged manually. 
+
+![image](https://github.com/dainst/idai-field/assets/29372760/a6204504-238c-4eb0-ac35-cc51b8c82e2a)
+
+Different characters and control signs can be added directly to the translation with the options being displayed right above the translation. 
+Below the strings, you have the option to skip the string or to save the translation and continue. 
 
 #Todo: add glossary terms
 
