@@ -63,6 +63,7 @@ At the top of the page, the options display 1/50 strings in this section (see sc
 ![image](https://github.com/dainst/idai-field/assets/29372760/7dbee389-80a9-46cc-8fe7-ddf5fdd9ac4c)
 
 In the translation window (note the top-right option to create a permalink to this item) the first part in the example (see screenshot) displays the german translation of the key, which is displayed at the top right. Besides the German there is a button to copy the string to the clipboard and right beside it one that clones the string into the translation (English in the example). 
+
 ![image](https://github.com/dainst/idai-field/assets/29372760/1fcefbe6-e96f-4adb-a5d1-2681d6210b6f)
 
 Right below the translation of the language you are translating into is displayed, every translation can be flagged with "Needs editing". They are automatically flagged as needing editing, when the original (German) string has changed or it has been lagged manually. 
