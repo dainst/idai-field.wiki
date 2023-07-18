@@ -38,7 +38,7 @@ After successful registration, you will be sent a confirmation link. Follow the 
 
 Next, create an issue in the [Field Desktop repository](https://github.com/dainst/idai-field). Please tell us your Weblate username and which languages you want to translate into, see screenshot. Use the label "translation" as shown below. 
 
-![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)eb
+![image](https://github.com/dainst/idai-field/assets/29372760/f6aeb537-364f-4cbd-8d3c-c45154f02e53)
 One of the admins will add you to the groups as quickly as possible so you can start. 
 
 If you want to become an admin for the language, mention this in the issue as well. Admins will be able to review the translations and be responsible for responding when a new version of Field Desktop is released. 
@@ -50,11 +50,11 @@ Pick the language that you are translating (if you have more than one and pick a
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/9cad8d6b-d9bc-4c7c-8d0f-4113b4d89fb1)
 
-Under "Strings status" you can see the unfinished strings, and strings marked for edit. If you click on "Untranslated strings" you will see all untranslated strings in this specific language. Clicking on "Browse" lets you look through the strings, "Translate" brings you into translation-mode and "Zen" changes into zenmode. In nenmode you see all items that are to be displayed in one list that can be scrolled through without switching the page. This mode is also useful for translating (see below). 
+Under "Strings status" you can see the unfinished strings, and strings marked for edit. If you click on "Untranslated strings" you will see all untranslated strings in this specific language. Clicking on "Browse" lets you look through the strings, "Translate" brings you into translation-mode and "Zen" changes into zenmode. In Zenmode you see all items that are to be displayed in one list that can be scrolled through without switching the page. This mode is also useful for translating (see below). 
 
-The most important parts of the application are the User interface, the Application window and the Application initialization. The Core Configuration should also be translated, but will be not grow with every version.
+The most important parts of the application are the User interface, the Application window and the Application initialization. The Core Configuration should also be translated, but will not grow with every version.
 
-When there are new terms added to the application window, they will show up on the top. When you click on "Translate" 
+When there are new terms added to the application window, they will show up on the top. When you click on "Translate" all the terms will appear in a new window.
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/8512d5f3-90ed-4547-9348-ff1bdf331b99)
 
