@@ -73,7 +73,14 @@ Right below the translation of the language you are translating into is displaye
 Different characters and control signs can be added directly to the translation with the options being displayed right above the translation. 
 Below the strings, you have the option to skip the string or to save the translation and continue. 
 
-#Todo: add glossary terms
+#### Using the glossary
+Weblate [glossaries](https://docs.weblate.org/en/latest/user/glossary.html) are useful for managing and controlling vocabulary within one language over all translations. They are designed to increase consistency throughout the translation. The availible terms can also be managed centrally to ensure consistency over the whole application. Glossary terms are translated the same way as regular strings. 
+To access the glossary click on the bottom option, tagged glossary. At the point of this manual being written there are only two terms in the glossary, color and project. These terms can be extended upon 
+![image](https://github.com/dainst/idai-field/assets/29372760/d98802e9-282d-4314-9c4f-491ad66474f8)
+
+Within the glossary all availible strings an translations can be viewed and untranslated terms can be translated. 
+Whil translating any other part of the application the proper glossary terms can be chosen and will be suggested when close sting matches for the availible terms are found (see below). 
+![image](https://github.com/dainst/idai-field/assets/29372760/c0ffda73-2c7c-42da-8c8c-3ee6f1d6b63a)
 
 
 ## Translating the user manual
