@@ -46,6 +46,8 @@ If you want to become an admin for the language, mention this in the issue as we
 
 ### 3. Translate!
 
+Activate the project watching in the Field Desktop project (Watch project Field Desktop).
+
 Pick the language that you are translating (if you have more than one and pick an option to start with. The navigation options all have an explainatory pop up text, that appears when you hover over the icon. 
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/9cad8d6b-d9bc-4c7c-8d0f-4113b4d89fb1)
