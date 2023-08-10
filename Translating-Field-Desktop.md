@@ -46,7 +46,7 @@ If you want to become an admin for the language, mention this in the issue as we
 
 ### 3. Translate!
 
-Activate the project watching in the Field Desktop project (Watch project Field Desktop).
+Activate the project watching in the Field Desktop project (Projects > Brwose all p rojects > select Field Desktop > Watch project Field Desktop).
 
 Pick the language that you are translating (if you have more than one and pick an option to start with. The navigation options all have an explainatory pop up text, that appears when you hover over the icon. 
 
