@@ -1,5 +1,4 @@
 # Backlog
-* Feldgruppierungen mit Wiederholfunktion
 * Abbildung von Plana / Abhüben und Profilen
 * Differenzierte Projektmitarbeiterverwaltung (Zugriff- Rollenmanagement)
 * Gleichzeitiges Editieren mehrerer Ressourcen
@@ -27,7 +26,6 @@
   * Maßnahmenübergreifende Matrix
   * Layout manuell korrigieren
 * Provenienz von Geodaten dokumentieren
-* Erweitertes Projekterstellungsmenü (Wizard)
 * Verbesserte Listenansicht mit konfigurierbarer Feldansicht
 * Anpinnen von Ressourceninformationen zum Vergleich
 * iDAI.field: Besserer Austausch von Geodaten
