@@ -8,8 +8,6 @@ The main application is currently Field Desktop, with Field Mobile as an upcomin
 
 While it is possible to run just one Field Desktop installation for your project on a single machine, the strength of Field is its capability for automatic database- and filesyncing between different Field Desktop installations. You find some examples for syncing setups [below](#Syncing-network-examples).
 
-For institutions that consider using Field, we would recommend setting up [FieldHub](FieldHub) which may serve as a centralized syncing server for all your researchers.
-
 
 # Field Desktop
 
@@ -28,6 +26,10 @@ See the application's internal [manual](https://github.com/dainst/idai-field/blo
 ## Translations
 
 If you would like to help translate Field Desktop into another language, please see [this Wiki page](Translating-Field-Desktop).
+
+# FieldHub
+
+For institutions that consider using Field, we would recommend setting up [FieldHub](FieldHub) which may serve as a centralized syncing server for all your researchers.
 
 # Syncing network examples
 
