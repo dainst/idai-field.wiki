@@ -48,11 +48,11 @@ If you want to become an admin for the language, mention this in the issue as we
 
 Activate project watching in the Field Desktop project (Projects > Browse all projects > select Field Desktop > Watch project Field Desktop).
 
-Pick the language that you are translating (if you have more than one) and pick an option to start with. The navigation options all have an explainatory pop up text that appears when you hover over the icon. 
+Pick the language that you are translating (if you have more than one) and pick an option to start with. The navigation options all have an explanatory pop up text that appears when you hover over the icon. 
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/9cad8d6b-d9bc-4c7c-8d0f-4113b4d89fb1)
 
-Under "Strings status" you can see the unfinished strings, and strings marked for edit. If you click on "Unfinished strings" you will see all strings that still need to be translated for this specific language. Clicking on "Browse" lets you look through the strings, "Translate" brings you into translation mode and "Zen" changes into zen mode. In zen mode you see all items that are to be displayed in one list that can be scrolled through without switching the page. This mode is also useful for translating (see below). 
+Under "Strings status" you can see the unfinished strings and strings marked for edit. If you click on "Unfinished strings" you will see all strings that still need to be translated for this specific language. Clicking on "Browse" lets you look through the strings, "Translate" brings you into translation mode and "Zen" changes into zen mode. In zen mode you see all items that are to be displayed in one single list that can be scrolled through without switching the page. This mode is also useful for translating (see below). 
 
 The most important components of the application are the _User interface_, the _Application window_ and the _Application initialization_. The _Core Configuration_ should also be translated, but will not grow with every version.
 
@@ -61,14 +61,14 @@ When there are new terms added to the application window, they will show up on t
 ![image](https://github.com/dainst/idai-field/assets/29372760/8512d5f3-90ed-4547-9348-ff1bdf331b99)
 
 #### Navigation options while translating 
-At the top of the page, the options display 1/50 strings in this section (see screenshots), besides that are the option to go to the beginning, back and to the next string or to the last one. Besides the basic navigation options at the top of the page, there is a search bar. Besides typing in a word to search for (which is searched within the translation, the key and also the language translated from) you have a lot of options here to filter the strings with, like string:needs-editing shows all strings that were flagged with "needs editing". The results of a search are shown and can be navigated through. If no results are available, a message will appear that no strings were found. 
+At the top of the page, the options display 1/50 strings in this section (see screenshots), besides that are the option to go to the beginning, back and to the next string or to the last one. Next to the basic navigation options at the top of the page, there is a search bar. Here you can type in a word to search for; the search is performed within the translation, the key and also the language translated from. You also have a lot of filter options here, e. g. string:needs-editing shows all strings that were flagged with "needs editing". The results of a search are shown and can be navigated through. If no results are available, a message will appear that no strings were found. 
 ![image](https://github.com/dainst/idai-field/assets/29372760/7dbee389-80a9-46cc-8fe7-ddf5fdd9ac4c)
 
-In the translation window (note the top-right option to create a permalink to this item) the first part in the example (see screenshot) displays the German translation of the key, which is displayed at the top right. Besides the German text there is a button to copy the string to the clipboard and right beside it one that clones the string into the translation (English in the example). 
+In the translation window (note the top-right option to create a permalink to this item) the first part in the example (see screenshot) displays the German translation of the key, which is displayed at the top right. Next to the German text there is a button to copy the string to the clipboard and right beside it one that clones the string into the translation (English in the example). 
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/1fcefbe6-e96f-4adb-a5d1-2681d6210b6f)
 
-Right below the translation of the language you are translating into is displayed, every translation can be flagged with "Needs editing". They are automatically flagged as needing editing when the original (German) string has changed or it has been flagged manually. 
+Right below the translation of the language you are translating into is displayed, each translation can be flagged as "Needs editing". They are automatically flagged as needing editing when the original (German) string has changed or it has been flagged manually. 
 
 ![image](https://github.com/dainst/idai-field/assets/29372760/a6204504-238c-4eb0-ac35-cc51b8c82e2a)
 
@@ -76,8 +76,8 @@ Different characters and control signs can be added directly to the translation 
 Below the strings, you have the option to skip the string or to save the translation and continue. 
 
 #### Using the glossary
-Weblate [glossaries](https://docs.weblate.org/en/latest/user/glossary.html) are useful for managing and controlling vocabularies within one language over all translations. They are designed to increase consistency throughout the translation. The available terms can also be managed centrally to ensure consistency over the whole application. Glossary terms are translated the same way as regular strings. 
-To access the glossary click on the bottom option, tagged glossary. At the point of this manual being written there are only two terms in the glossary, color and project. These terms can be extended upon. 
+Weblate [glossaries](https://docs.weblate.org/en/latest/user/glossary.html) are useful for managing and controlling vocabularies within one language over all translations. They are designed to increase consistency throughout the translation. The available terms can also be managed centrally to ensure consistency across the application. Glossary terms are translated the same way as regular strings. 
+To access the glossary, click on the bottom option "Glossary". At the point of this manual being written there are only two terms in the glossary, color and project. These terms can be extended upon. 
 ![image](https://github.com/dainst/idai-field/assets/29372760/d98802e9-282d-4314-9c4f-491ad66474f8)
 
 Within the glossary all available strings and translations can be viewed and untranslated terms can be translated. 
