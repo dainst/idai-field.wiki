@@ -1,18 +1,18 @@
-FieldHub may serve as a central synchronisation server for different projects using [Field Desktop](../desktop) clients.
+Field Hub may serve as a central synchronisation server for different projects using [Field Desktop](../desktop) clients.
 
 In general there are two aspects to syncing Field data:
 1. Image data
 2. Database data
 
-Image data is saved as files directly in filesystem, while everything else resides in a [CouchDB](https://couchdb.apache.org/) (FieldHub) or [PouchDB](https://pouchdb.com/) (Field Desktop). FieldHub serves as a simple reverse proxy to a CouchDB installation, because CouchDB and PouchDB are able to sync database states out of the box (see its official [documentation](https://docs.couchdb.org/en/stable/replication/index.html)). Besides this reverse proxy, the FieldHub application implements the image file syncing logic.
+Image data is saved as files directly in filesystem, while everything else resides in a [CouchDB](https://couchdb.apache.org/) (Field Hub) or [PouchDB](https://pouchdb.com/) (Field Desktop). Field Hub serves as a simple reverse proxy to a CouchDB installation, because CouchDB and PouchDB are able to sync database states out of the box (see its official [documentation](https://docs.couchdb.org/en/stable/replication/index.html)). Besides this reverse proxy, the Field Hub application implements the image file syncing logic.
 
-If you are already running your own CouchDB, you can install FieldHub alongside by setting its environment variables accordingly (see below). Each project creates its own database within CouchDB.
+If you are already running your own CouchDB, you can install Field Hub alongside by setting its environment variables accordingly (see below). Each project creates its own database within CouchDB.
 
 # Installation
 
 ## Recommended server specification
 
-FieldHub is not that resource hungry when it comes to CPU and RAM usage. Your main concern should probably be the available hard drive space: Projects may produce a lot of high resolution images, so plan accordingly.
+Field Hub is not that resource hungry when it comes to CPU and RAM usage. Your main concern should probably be the available hard drive space: Projects may produce a lot of high resolution images, so plan accordingly.
 
 ## Prerequisites
 
@@ -29,12 +29,12 @@ The Docker images are currently hosted in the Github Container Registry: https:/
 * COUCHDB_URL, base url to your CouchDB installation, for example "http://example.com:5984".
 * COUCHDB_ADMIN_NAME, admin username for the CouchDB.
 * COUCHDB_ADMIN_PASSWORD, admin password for the CouchDB.
-* COUCHDB_USER_NAME, application user name used by FieldHub. The user will be created if you run the setup command.
-* COUCHDB_USER_PASSWORD, application user password used by FieldHub.
+* COUCHDB_USER_NAME, application user name used by Field Hub. The user will be created if you run the setup command.
+* COUCHDB_USER_PASSWORD, application user password used by Field Hub.
 
 **Volumes**
 
-The FieldHub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user has read/write access.
+The Field Hub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user has read/write access.
 
 See also the [deployment example](https://github.com/dainst/idai-field/tree/master/server/deployment_example).
 
@@ -56,7 +56,7 @@ The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.2.0/ser
 
 ## General usage
 
-To call the CLI functions (from within your FieldHub docker container) use the pattern:
+To call the CLI functions (from within your Field Hub docker container) use the pattern:
 
 ```
 /app/bin/field_hub eval 'FieldHub.CLI.<function_name>("<string parameter>")'
@@ -122,17 +122,17 @@ As described in the [deployment](#deployment) section, files are stored at `/fil
 
 __In general, you should always mount a Docker volume at `/files` to avoid data loss when containers are recreated.__
 
-FieldHub never discards image data: If FieldHub receives a `delete` request while syncing, the original file is kept and FieldHub creates an empty file of the same name with
-a tombstone suffix (`<file UUID>.deleted`). Afterwards, FieldHub will treat the file as deleted while syncing.
+Field Hub never discards image data: If Field Hub receives a `delete` request while syncing, the original file is kept and Field Hub creates an empty file of the same name with
+a tombstone suffix (`<file UUID>.deleted`). Afterwards, Field Hub will treat the file as deleted while syncing.
 
 # Restoring backups
 
-Restoring backups under the same project name is tricky, because as long as one person still uses the old state and is actively syncing with FieldHub, the syncing logic will just fast forward from your restored backup to that person's state. We recommend therefore to restore backups with a new or updated project name. 
+Restoring backups under the same project name is tricky, because as long as one person still uses the old state and is actively syncing with Field Hub, the syncing logic will just fast forward from your restored backup to that person's state. We recommend therefore to restore backups with a new or updated project name. 
 
 1. Database
 
 * If you backed up by copying `.couch` files, copy the backed up `.couch` file into your CouchDB's `data/shards` directory with a new database name: For example `my_project.1234567890.couch` may become `my_project_backup.1234567890.couch`.
-* If you backed up using replication, replicate the backup with an updated name like `my_project_backup` into the CouchDB used by FieldHub.
+* If you backed up using replication, replicate the backup with an updated name like `my_project_backup` into the CouchDB used by Field Hub.
 
 Afterwards open your database in [Fauxton](https://couchdb.apache.org/fauxton-visual-guide/index.html) and search for the project's `Project` document:
 
@@ -148,7 +148,7 @@ Open the document and update the `identifier` field to match the new project nam
 
 2. Image files
 
-Copy the backed up image files to FieldHub's image directory with the new name: `<path on your host>/files/my_project_backup/`. Make sure FieldHub is able to read/write the copied directory.
+Copy the backed up image files to Field Hub's image directory with the new name: `<path on your host>/files/my_project_backup/`. Make sure Field Hub is able to read/write the copied directory.
 
 3. Recreate user
 
