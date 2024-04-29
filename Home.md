@@ -27,9 +27,9 @@ See the application's internal [manual](https://github.com/dainst/idai-field/blo
 
 If you would like to help translate Field Desktop into another language, please see [this Wiki page](Translating-Field-Desktop).
 
-# FieldHub
+# Field Hub
 
-For institutions that consider using Field Desktop, we would recommend setting up [FieldHub](FieldHub) which may serve as a centralized syncing server for all your researchers.
+For institutions that consider using Field Desktop, we would recommend setting up [Field Hub](FieldHub) which may serve as a centralized syncing server for all your researchers.
 
 # Syncing network examples
 
@@ -37,7 +37,7 @@ Here are some network topologies currently in use.
 
 ## <span style="color: #008B00;">Field Desktop</span> installations only
 
-This setup does not require a FieldHub server installation. All researchers sync between their machines (laptops or desktop PCs) via local area network.
+This setup does not require a Field Hub server installation. All researchers sync between their machines (laptops or desktop PCs) via local area network.
 
 ```mermaid
 flowchart LR;
@@ -55,16 +55,16 @@ flowchart LR;
     style E fill:#008B00
 ```
 
-## <span style="color: #008B00;">Field Desktop</span> installations and institution's <span style="color: #00008B;">FieldHub</span> server
+## <span style="color: #008B00;">Field Desktop</span> installations and institution's <span style="color: #00008B;">Field Hub</span> server
 
-If your institution wants to collect all research data centrally, you may setup a FieldHub server instance and let all your researchers sync to it.
+If your institution wants to collect all research data centrally, you may setup a Field Hub server instance and let all your researchers sync to it.
 
 ```mermaid
 flowchart LR;
-    Hub[FieldHub Server] <--> A[Researcher A, Project A];
-    Hub[FieldHub Server] <--> B[Researcher B, Project A];
-    Hub[FieldHub Server] <--> C[Researcher C, Project B];
-    Hub[FieldHub Server] <--> D[Researcher D, Project B];
+    Hub[Field Hub Server] <--> A[Researcher A, Project A];
+    Hub[Field Hub Server] <--> B[Researcher B, Project A];
+    Hub[Field Hub Server] <--> C[Researcher C, Project B];
+    Hub[Field Hub Server] <--> D[Researcher D, Project B];
 
     classDef default color:#fff
     style Hub fill:#00008B
@@ -76,11 +76,11 @@ flowchart LR;
 
 ## <span style="color: #008B00;">Field Desktop</span> installation as a pseudo proxy server
 
-If bandwidth is a concern on excavation, you may also use a desktop PC or laptop on site running Field Desktop as a local 'pseudo server' to collect data and facilitate syncing to your institution's FieldHub server. This will reduce redundant upload/download bandwith usage compared to the topology variant above.
+If bandwidth is a concern on excavation, you may also use a desktop PC or laptop on site running Field Desktop as a local 'pseudo server' to collect data and facilitate syncing to your institution's Field Hub server. This will reduce redundant upload/download bandwith usage compared to the topology variant above.
 
 ```mermaid
 flowchart LR;
-    Pseudo[Pseudo Server] <-->  Hub[FieldHub Server];
+    Pseudo[Pseudo Server] <-->  Hub[Field Hub Server];
     Pseudo[Pseudo Server] <--> A[Researcher A];
     Pseudo[Pseudo Server] <--> B[Researcher B];
     Pseudo[Pseudo Server] <--> C[Researcher C];
@@ -101,14 +101,14 @@ The topologies above can also be combined.
 
 ```mermaid
 flowchart LR;
-    Pseudo[Pseudo Server, Project A] <-->  Hub[FieldHub Server];
+    Pseudo[Pseudo Server, Project A] <-->  Hub[Field Hub Server];
     Pseudo[Pseudo Server, Project A] <--> A[Researcher A, Project A];
     Pseudo[Pseudo Server, Project A] <--> B[Researcher B, Project A];
-    Hub[FieldHub Server] <--> C[Researcher C, Project B];
-    Hub[FieldHub Server] <--> D[Researcher D, Project B];
+    Hub[Field Hub Server] <--> C[Researcher C, Project B];
+    Hub[Field Hub Server] <--> D[Researcher D, Project B];
     A[Researcher A, Project A] <--> E[Researcher E, Project A];
     A[Researcher A, Project A] <--> F[Researcher F, Project A];
-    G[Researcher G, Project A] <--> Hub[FieldHub Server];
+    G[Researcher G, Project A] <--> Hub[Field Hub Server];
 
     classDef default color:#fff
     style Hub fill:#00008B
@@ -126,4 +126,4 @@ flowchart LR;
 
 After field research documentation has been created using [Field Desktop](desktop), there are several ways to process or publish your data.
 * Export CSV/GeoJSON/Shapefiles from within the Field Desktop application.
-* Access the underlying CouchDB (FieldHub) or PouchDB (Field Desktop) directly. CouchDB provides its own [Rest API](https://docs.couchdb.org/en/3.2.0/api/index.html), but there also exist native libraries like [sofa](https://github.com/ropensci/sofa) for [R](https://www.r-project.org). An example sofa implementation by [Lisa Steinmann](https://orcid.org/0000-0002-2215-1243) can be found [here](https://github.com/lsteinmann/idaifieldR).
+* Access the underlying CouchDB (Field Hub) or PouchDB (Field Desktop) directly. CouchDB provides its own [Rest API](https://docs.couchdb.org/en/3.2.0/api/index.html), but there also exist native libraries like [sofa](https://github.com/ropensci/sofa) for [R](https://www.r-project.org). An example sofa implementation by [Lisa Steinmann](https://orcid.org/0000-0002-2215-1243) can be found [here](https://github.com/lsteinmann/idaifieldR).
