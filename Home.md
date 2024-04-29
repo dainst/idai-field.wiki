@@ -29,7 +29,7 @@ If you would like to help translate Field Desktop into another language, please 
 
 # Field Hub
 
-For institutions that consider using Field Desktop, we would recommend setting up [Field Hub](FieldHub) which may serve as a centralized syncing server for all your researchers.
+For institutions that consider using Field Desktop, we would recommend setting up [Field Hub](Field Hub) which may serve as a centralized syncing server for all your researchers.
 
 # Syncing network examples
 
