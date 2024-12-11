@@ -34,80 +34,27 @@ The Docker images are currently hosted in the Github Container Registry: https:/
 
 **Volumes**
 
-The Field Hub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user has read/write access.
+The Field Hub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user `nobody` has read/write access.
 
 See also the [deployment example](https://github.com/dainst/idai-field/tree/master/server/deployment_example).
 
-## First steps
+## Setting up projects
 
-_(If you have an existing project in your Field Client, you also have to create an empty project with the same name as described below. When you first sync your Field Desktop to the server, the server database and images will get updated to the Field Desktop's project state.)_
+To create a new project, log in as the CouchDB Administrator. 
 
-- First you should run the setup [CLI](#manual) command `setup()`: 
-```
-/app/bin/field_hub eval 'FieldHub.CLI.setup()'
-```
-- Now you should be able to login the web interface with your CouchDB admin credentials and create one or more projects.
+On the initial page, you can see all projects in your application. In a new installation the only thing you will see is the "Create new project" button. This will take you to the respective interface where you need to decide on a project identifier and a password. 
 
-Afterwards you should be able to use the project password to sync your Field Desktop Client with the server.
+### If you already have an existing project in Field Desktop
 
-# Command Line Interface (CLI)
+Make sure to use the same project identifier as in the Field Desktop application. If you are unsure what your project's identifier is, click on the name in the top right corner of the desktop application. This should open the "Edit Project" window, in the top bar you should be able to see the "Project name" in bold, followed by the project identifier. If you did not setup "Project name", you will only see the project identifier in bold.
 
-The [FieldHub.CLI](https://github.com/dainst/idai-field/blob/field_hub-3.2.0/server/lib/field_hub/cli.ex) module implements a range of CLI functions.
+Once you have created a project with the correct project identifier in Field Hub, you should be able to setup synchronization in the Desktop Application.
 
-## General usage
+### If you want to start a new project
 
-To call the CLI functions (from within your Field Hub docker container) use the pattern:
+FieldHub only initializes an empty database, the actual project setup has to be done in Field Desktop, so: First create a new project in the Desktop client, setup your configuration as you would normally do. Afterwards create a project with matching project identifier in Field Hub, then synchronize from your Desktop application to the FieldHub server.
 
-```
-/app/bin/field_hub eval 'FieldHub.CLI.<function_name>("<string parameter>")'
-```
-
-For example add a new project by running:
-
-```
-/app/bin/field_hub eval 'FieldHub.CLI.create_project("my_project", "very_secret_password")'
-```
-
-## Core commands
-
-`FieldHub.CLI.setup()`
-
-Runs the basic setup that will
-- Initialize the CouchDB in single node mode (if not already initialized).
-- Create the application internal user (if not already present).
-- Set the application user as a member to all (non-system) databases in the CouchDB.
-
-`FieldHub.CLI.create_project("<project_name>", "<user_password>")`
-
-Creates a project with name `<project_name>`, adds a user with name `<project_name>` and password `<user_password>`.
-
-`FieldHub.CLI.create_project("<project_name>")`
-
-Creates a project with name `<project_name>`, adds a user with name `<project_name>` and a random password (make sure to write it down).
-
-`FieldHub.CLI.delete_project("<project_name>")`
-
-Deletes the specified project's database, while keeping all files that have been uploaded.
-
-`FieldHub.CLI.delete_project("<project_name>", true)`
-
-Deletes the specified project's database and all uploaded files.
-
-`FieldHub.CLI.get_project_statistics("<project_name>")`
-
-Prints statistics about the given project (number of documents in the database, uploaded files...).
-
-`FieldHub.CLI.get_project_statistics()`
-
-Prints statistics about the _all_ projects (number of documents in the database, uploaded files...)
-
-`FieldHub.CLI.get_project_issues("<project_name>")`
-
-Prints issues with the given project (for example missing original images), that project members should fix before publication.
-
-`FieldHub.CLI.set_password("<user_name>", "<user_password>")`
-
-Sets new password `<user_password>` for user with name `<user_name>`.
+Other users should then use the "Download project" functionality in Field Desktop to get the newly setup project.
 
 # Creating backups
 
