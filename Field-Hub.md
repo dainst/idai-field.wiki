@@ -42,7 +42,7 @@ See also the [deployment example](https://github.com/dainst/idai-field/tree/mast
 
 To create a new project, log in as the CouchDB Administrator. 
 
-On the initial page, you can see all projects in your Field Hub service. In a new installation the only thing you will see is the "Create new project" button. This will take you to the respective interface where you need to decide on a project identifier and a password. 
+On the initial page, you can see all projects on your Field Hub server. In a new installation the only thing you will see is the "Create new project" button. This will take you to the respective interface where you need to decide on a project identifier and a password. 
 
 ### If you already have an existing project in Field Desktop
 
