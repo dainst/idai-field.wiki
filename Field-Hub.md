@@ -34,7 +34,7 @@ The Docker images are currently hosted in the Github Container Registry: https:/
 
 **Volumes**
 
-The Field Hub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user `nobody` has read/write access.
+The Field Hub application will save synced images at `/files` within the Docker container. If you want to make the images persistent, you should therefore mount a host volume accordingly and make sure the container user [`nobody`](https://en.wikipedia.org/wiki/Nobody_(username)) has read/write access.
 
 See also the [deployment example](https://github.com/dainst/idai-field/tree/master/server/deployment_example).
 
