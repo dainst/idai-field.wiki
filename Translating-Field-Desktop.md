@@ -1,4 +1,4 @@
-The German Archaeological Institute’s ([DAI](https://www.dainst.org)) software for the documentation of field research is currently managed by the development team in English and German. All other languages are managed by the community. This page explains the why and how of translating the application (user interface and configuration) into a new language or participating in the translation effort for one of the already available languages. 
+Field Desktop is currently provided by the development team in English and German. Translations for all other languages are managed by the community. This page explains the why and how of translating the application (user interface and configuration) into a new language or participating in the translation effort for one of the already available languages. 
 
 ## Purpose
 
