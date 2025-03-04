@@ -21,7 +21,7 @@ You can install the latest version of Field Desktop by downloading it from the [
 
 ## Manual
 
-See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.5.0/desktop/src/manual/manual.en.md).
+See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.5.1/desktop/src/manual/manual.en.md).
 
 ## Translations
 
