@@ -43,6 +43,14 @@ Open the DMG file and move the Field Desktop Icon to the "Applications" folder t
 
 The user data is stored in the directory "/Users/[USERNAME]/Library/Application Support/idai-field-client". This directory contains the databases of all projects created or downloaded by this user, as well as configuration settings and imagestore data (if the path to the imagestore directory hasn't been changed in the settings).
 
+### Linux
+
+Open the AppImage file to start the application. Please note that with some Linux operating systems (e. g. newer Ubuntu versions), errors may occur when running AppImage files. You can find information on how to solve the problem in the [troubleshooting section of the AppImage homepage](https://docs.appimage.org/user-guide/troubleshooting).
+
+### Updating an existing version
+
+You can also start the installation if an older version of the application is already installed. In this case, Field Desktop will be updated to the new version. Existing projects are normally retained. However, it is strongly recommended that you create backup files of all important projects before the update, as data may be lost in exceptional cases.
+
 ## Deinstallation
 
 Please note that when deleting the application, the user data directories are **not** removed. This means that all project databases for all users will still be available after reinstalling the application. If you want to remove all project data as well, you can delete the user directory for each user manually.
