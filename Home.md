@@ -35,6 +35,16 @@ If installed only for the currently active user, the default installation path i
 
 Regardless of which option you chose, the user data for each user that is working with the application is always stored in the directory "C:\Users\\[USERNAME]\AppData\Roaming\idai-field-client". This directory contains the databases of all projects created or downloaded by this user, as well as configuration settings and imagestore data (if the path to the imagestore directory hasn't been changed in the settings).
 
+#### Silent installation
+
+To install the application from the command line silently (without a graphical user interface), you can use the command line parameter "/S", optionally in combination with other parameters. The following command line parameters are supported:
+
+* **/S** Silent installation
+* **/currentuser** Install the application only for the current user
+* **/allusers** Install the application for all users (administrator rights required)
+* **/D=[PATH]** Set a custom installation path (e. g. "/D=C:\Example\Field")
+
+
 ### macOS
 
 Open the DMG file and move the Field Desktop Icon to the "Applications" folder to install Field Desktop on your computer.
