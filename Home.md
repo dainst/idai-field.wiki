@@ -19,6 +19,42 @@ Field Desktop is the main desktop (**MacOS**, **Windows** or **Linux**) applicat
 
 You can install the latest version of Field Desktop by downloading it from the [GitHub releases page](https://github.com/dainst/idai-field/releases/latest). Choose the installer for your operating system.
 
+### Windows
+
+The Windows installer allows choosing between installing the application for all users of the computer and installing it just for the currently active user.
+
+#### Installing for all users
+
+You need to be an administrator to select this option. You can now edit the installation path. Per default, the application is installed in the directory "C:\Program Files\Field Desktop" when installing it for all users.
+
+#### Installing only for the current user
+
+If installed only for the currently active user, the default installation path is "C:\Users\\[USERNAME]\AppData\Local\Programs\Field Desktop".
+
+#### User data
+
+Regardless of which option you chose, the user data for each user that is working with the application is always stored in the directory "C:\Users\\[USERNAME]\AppData\Roaming\idai-field-client". This directory contains the databases of all projects created or downloaded by this user, as well as configuration settings and imagestore data (if the path to the imagestore directory hasn't been changed in the settings).
+
+### macOS
+
+Open the DMG file and move the Field Desktop Icon to the "Applications" folder to install Field Desktop on your computer.
+
+#### User data
+
+The user data is stored in the directory "/Users/[USERNAME]/Library/Application Support/idai-field-client". This directory contains the databases of all projects created or downloaded by this user, as well as configuration settings and imagestore data (if the path to the imagestore directory hasn't been changed in the settings).
+
+## Deinstallation
+
+Please note that when deleting the application, the user data directories are **not** removed. This means that all project databases for all users will still be available after reinstalling the application. If you want to remove all project data as well, you can delete the user directory for each user manually.
+
+### Windows
+
+Execute the file "Uninstall Field Desktop.exe" in the directory where Field Desktop has been installed.
+
+### macOS
+
+Delete "Field Desktop" from the applications folder.
+
 ## Manual
 
 See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.5.1/desktop/src/manual/manual.en.md).
