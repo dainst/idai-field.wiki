@@ -75,7 +75,7 @@ Delete "Field Desktop" from the applications folder.
 
 ## Manual
 
-See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.6.0/desktop/src/manual/manual.en.md).
+See the application's internal [manual](https://github.com/dainst/idai-field/blob/v3.6.1/desktop/src/manual/manual.en.md).
 
 ## Translations
 
