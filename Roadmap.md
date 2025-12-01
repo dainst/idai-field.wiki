@@ -9,6 +9,7 @@
 * Vermessungsdaten
   * Bessere Abbildung von Vermessungsdaten (z.B. Referenzpunkte …)
   * Bessere Metadaten zu Koordinatensystemen
+  * Provenienz von Geodaten dokumentieren
 * Export von Reports
 * Farbmanagement (objektive Farbbeschreibungen für iDAI.field)
 * Im- und Export von Archivpaketen
@@ -17,7 +18,6 @@
   * Korrekte Anzeige von Perioden/Phasen
   * Maßnahmenübergreifende Matrix
   * Layout manuell korrigieren
-* Provenienz von Geodaten dokumentieren
 * Verbesserte Listenansicht mit konfigurierbarer Feldansicht
 * Anpinnen von Ressourceninformationen zum Vergleich
 * iDAI.field: Besserer Austausch von Geodaten
