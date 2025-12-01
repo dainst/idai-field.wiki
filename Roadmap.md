@@ -20,5 +20,4 @@
   * Layout manuell korrigieren
 * Verbesserte Listenansicht mit konfigurierbarer Feldansicht
 * Anpinnen von Ressourceninformationen zum Vergleich
-* iDAI.field: Besserer Austausch von Geodaten
 * Füllung von Polygonen ausblendbar, oder Polylinien schließbar machen
