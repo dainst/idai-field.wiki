@@ -6,7 +6,6 @@
   * Filestore in Field Desktop / Dokumentenverwaltung
   * Tagebuchansicht
 * 3D-Objektviewer in Field Desktop & iDAI.field Web
-* 3D-Karte
 * Vermessungsdaten
   * Bessere Abbildung von Vermessungsdaten (z.B. Referenzpunkte …)
   * Bessere Metadaten zu Koordinatensystemen
