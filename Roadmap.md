@@ -4,7 +4,6 @@
 * Gleichzeitiges Editieren mehrerer Ressourcen
 * Feld-Tagebücher
   * Filestore in Field Desktop / Dokumentenverwaltung
-  * Abbildung von Workflows 
   * Tagebuchansicht
 * 3D-Objektviewer in Field Desktop & iDAI.field Web
 * 3D-Karte
