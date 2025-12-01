@@ -10,10 +10,6 @@
 * Vermessungsdaten
   * Bessere Abbildung von Vermessungsdaten (z.B. Referenzpunkte …)
   * Bessere Metadaten zu Koordinatensystemen
-* Verlinkung von Daten in externen Webservices
-* iDAI.field Web
-  * Projekt- und kategorieabhängige Filter
-  * Versionierung von Projektständen
 * Export von Reports
 * Farbmanagement (objektive Farbbeschreibungen für iDAI.field)
 * Im- und Export von Archivpaketen
