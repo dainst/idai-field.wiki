@@ -20,4 +20,4 @@
   * Layout manuell korrigieren
 * Verbesserte Listenansicht mit konfigurierbarer Feldansicht
 * Anpinnen von Ressourceninformationen zum Vergleich
-* Füllung von Polygonen ausblendbar, oder Polylinien schließbar machen
+* Füllung von Polygonen ausblendbar / Darstellungsoptionen für Geometrien
